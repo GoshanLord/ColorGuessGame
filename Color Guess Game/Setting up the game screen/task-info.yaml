@@ -1,0 +1,16 @@
+type: edu
+files:
+  - name: src/index.html
+    visible: true
+    learner_created: false
+  - name: test/test.js
+    learner_created: false
+  - name: src/style.css
+    visible: true
+    learner_created: true
+feedback_link: https://hyperskill.org/projects/451/stages/2613/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Sat, 28 Feb 2026 15:28:40 UTC"
+record: 1
